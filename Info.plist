@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>Browser Window Drag</string>
+    <key>CFBundleDisplayName</key>
+    <string>Browser Window Drag</string>
+    <key>CFBundleIdentifier</key>
+    <string>local.chrome-window-drag</string>
+    <key>CFBundleExecutable</key>
+    <string>ChromeWindowDrag</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.2</string>
+    <key>CFBundleVersion</key>
+    <string>3</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>Chromeのウィンドウをドラッグしている間、位置を更新するために使います。</string>
+</dict>
+</plist>
